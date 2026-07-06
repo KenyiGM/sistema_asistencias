@@ -1,0 +1,2 @@
+class SedeNoEncontradaException(Exception):
+    pass

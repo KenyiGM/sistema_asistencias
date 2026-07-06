@@ -1,0 +1,2 @@
+class AreaNoEncontradaException(Exception):
+    pass

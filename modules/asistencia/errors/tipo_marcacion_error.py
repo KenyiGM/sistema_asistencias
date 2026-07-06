@@ -1,0 +1,2 @@
+class TipoMarcacionNoEncontradaException(Exception):
+    pass

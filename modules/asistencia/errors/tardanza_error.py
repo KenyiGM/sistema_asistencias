@@ -1,0 +1,2 @@
+class TardanzaNoEncontradaException(Exception):
+    pass

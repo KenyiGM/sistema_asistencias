@@ -1,0 +1,2 @@
+class HorarioDetalleNoEncontradoException(Exception):
+    pass

@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Variables de entorno (contienen secretos)
+.env
+
+# Base de datos SQLite
+*.db
+*.db-shm
+*.db-wal
+*.db.bak
+
+# IDEs y editores
+.vscode/
+.idea/
+*.suo
+*.user
+
+# pytest y cache
+.pytest_cache/
+.ruff_cache/
+
+# Otros
+*.log

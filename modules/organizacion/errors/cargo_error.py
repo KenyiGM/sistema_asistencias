@@ -1,0 +1,2 @@
+class CargoNoEncontradoException(Exception):
+    pass

@@ -1,0 +1,15 @@
+from fastapi import APIRouter
+
+asistencias_route = APIRouter()
+
+from modules.asistencia.routes.marcacion_route import marcacion_route
+from modules.asistencia.routes.tipo_marcacion_route import tipo_marcacion_route
+from modules.asistencia.routes.tardanza_route import tardanza_route
+from modules.asistencia.routes.asistencia_route import asistencia_route
+from modules.asistencia.routes.estado_asistencia_route import estado_asistencia_route
+
+asistencias_route.include_router(marcacion_route)
+asistencias_route.include_router(tipo_marcacion_route)
+asistencias_route.include_router(tardanza_route)
+asistencias_route.include_router(asistencia_route)
+asistencias_route.include_router(estado_asistencia_route)

@@ -1,0 +1,2 @@
+class UbicacionNoEncontradaException(Exception):
+    pass
